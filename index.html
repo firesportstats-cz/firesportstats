@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FiresportStats | Požární sport v číslech</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #101b2d;
+            color: white;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 8%;
+            background: #14243a;
+            border-bottom: 1px solid #293b53;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            color: #e6b94f;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #e6b94f;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            color: #b5c2d3;
+            font-size: 18px;
+            margin-bottom: 35px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #e6b94f;
+            color: #101b2d;
+            padding: 15px 28px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .section {
+            padding: 45px 8%;
+        }
+
+        .section h2 {
+            margin-bottom: 25px;
+            font-size: 28px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: #1c3048;
+            padding: 30px;
+            border-radius: 10px;
+            border: 1px solid #30445e;
+        }
+
+        .card h3 {
+            color: #e6b94f;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #b5c2d3;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #8d9bad;
+            border-top: 1px solid #293b53;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 650px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">🏆 FIRESPORTSTATS</div>
+
+        <nav>
+            <a href="#domu">Domů</a>
+            <a href="#zebriky">Žebříčky</a>
+            <a href="#zavody">Závody</a>
+            <a href="#kontakt">Kontakt</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="domu">
+            <h1>Požární sport v číslech.</h1>
+            <p>Výsledky. Žebříčky. Statistiky.</p>
+            <a href="#zebriky" class="button">
+                PROHLÉDNOUT ŽEBŘÍČKY
+            </a>
+        </section>
+
+        <section class="section" id="zebriky">
+            <h2>Co u nás najdeš?</h2>
+
+            <div class="cards">
+                <div class="card">
+                    <h3>🏆 Žebříčky</h3>
+                    <p>Pořadí závodníků podle dosažených výkonů.</p>
+                </div>
+
+                <div class="card" id="zavody">
+                    <h3>📅 Závody</h3>
+                    <p>Kalendář soutěží a jejich výsledky.</p>
+                </div>
+
+                <div class="card">
+                    <h3>👤 Závodníci</h3>
+                    <p>Profily, osobní rekordy a statistiky.</p>
+                </div>
+
+                <div class="card">
+                    <h3>🥇 Rekordy</h3>
+                    <p>Nejlepší výkony požárního sportu.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="kontakt">
+        <p>© 2026 FiresportStats | Požární sport v číslech</p>
+    </footer>
+
+</body>
+</html>
